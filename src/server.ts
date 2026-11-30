@@ -2,7 +2,7 @@ import app from "./app.js";
 
 app.get("/", async () => {
   return {
-    message: "Hello from Fastify + TypeScript + Docker!",
+    message: "Hello from GitHub actions Automation",
   };
 });
 
